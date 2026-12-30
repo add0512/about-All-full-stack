@@ -1,2 +1,2 @@
 # about-All-full-stack
-learning from github all full stack by github author ,who name is caomaolufei
+Learn AI full-stack development from GitHub by following the author caomaolufei
